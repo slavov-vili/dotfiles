@@ -3,12 +3,12 @@
 
 
 # TODOs
-- [ ] Add rofi configuration for i3 (dmenu-style)
-- [ ] Add examples of how different tools can be customized: bash, git, i3 includes?
 - [ ] Prevent scripts from blindly overwriting stuff
     * Option 1: Create backups before copying files
     * Option 2: Add support for fetch (from dest) to keep the files here up to date
 - [ ] Move tool-specific executable files in some bin/ folder? Just .config/ seems weird.
+- [ ] Add examples of how different tools can be customized: bash, git, i3 includes?
+- [ ] Add rofi configuration for i3 (dmenu-style)
 
 
 

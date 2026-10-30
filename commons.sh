@@ -65,6 +65,9 @@ copy_items() {
     _dest_pattern=''
 
     case "$_file_mapping" in
+      # Skip comments and empty lines
+      ""|\#*) continue ;;
+
       "$_src_dir_prefix"*)
         _src_dir="$(get_dir_from_mapping "$_src_dir_prefix" "$_file_mapping")"
         if [ ! -e "$_src_dir" ]; then
