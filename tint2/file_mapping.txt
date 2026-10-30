@@ -1,0 +1,6 @@
+dest_dir: $HOME/.config/tint2
+# start_menu.desktop
+tint2rc_custom_adapta:tint2rc
+
+dest_dir: $HOME/.icons/tint2
+icons

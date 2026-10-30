@@ -1,0 +1,3 @@
+rc.xml
+autostart
+menu.xml

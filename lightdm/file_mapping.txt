@@ -1,0 +1,5 @@
+dest_dir: $HOME
+xprofile:.xprofile
+
+dest_dir: /etc/lightdm
+lightdm.conf

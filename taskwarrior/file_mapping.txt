@@ -1,0 +1,6 @@
+dest_dir: $HOME
+taskrc:.taskrc
+
+# !!! REMINDER: Don't forget to recover your backed up data files.
+#     Data files go in ' $HOME/.task'.
+

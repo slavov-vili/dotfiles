@@ -1,0 +1,2 @@
+dest_dir: $HOME/.config
+mimeapps.list

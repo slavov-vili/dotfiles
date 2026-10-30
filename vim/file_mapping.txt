@@ -1,0 +1,5 @@
+dest_dir: $HOME/.config/nvim
+init.lua
+colors
+plugin
+

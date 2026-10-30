@@ -1,0 +1,6 @@
+config.rasi
+keybinds.rasi
+widgets
+scripts
+themes
+
