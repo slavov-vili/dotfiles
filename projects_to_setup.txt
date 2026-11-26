@@ -2,11 +2,10 @@ Scripts
 alacritty
 bash
 git
-lightdm
-rofi
-dunst
 i3
+lightdm
+picom
 polybar
+rofi
 tmux
 vim
-
