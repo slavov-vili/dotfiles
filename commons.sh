@@ -96,6 +96,7 @@ copy_items() {
     # mindepth disregards the dir itself
     for _src_item_orig in $(find "$_src_dir" -mindepth 1 -name "$_src_pattern")
     do
+      _dest_pattern=''
       # Handle profile-specific items
       _src_item="$(get_filename_for_profile "$_src_item_orig" "$_profile")"
       # echo "Source: '$_src_item'"
