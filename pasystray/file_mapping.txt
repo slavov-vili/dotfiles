@@ -1,0 +1,3 @@
+dest_dir: /etc/xdg/autostart
+pasystray.desktop
+
