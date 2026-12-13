@@ -12,7 +12,7 @@
 set $mod Mod4
 set $alt Mod1
 set $default_title_format %title
-set $font pango:DejaVu Sans Mono 16
+set $font pango:DejaVu Sans Mono 13
 set $mark_size 1
 
 # Direction keys

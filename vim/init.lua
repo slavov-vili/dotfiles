@@ -14,6 +14,7 @@ vim.pack.add({
     { src = GITHUB .. '/tpope/vim-surround' },
     { src = GITHUB .. '/echasnovski/mini.ai' },
     -- Completion
+    -- { src = GITHUB .. '/behaviorism/ido-completion.nvim' },
     { src = GITHUB .. '/hrsh7th/cmp-buffer' },
     { src = GITHUB .. '/hrsh7th/cmp-cmdline' },
     { src = GITHUB .. '/hrsh7th/cmp-nvim-lsp' },
@@ -184,15 +185,15 @@ map("<leader>:", "yy:@\"<cr>",    { desc = "Execute line under cursor as vim com
 map("<leader>:", "y:@\"<cr>",     { desc = "Execute selection as vim command"},         "v")
 
 -- Tab manipulation
-map("<Tab>n", " :tabnew ",        { desc = "New tab"},               "n")
-map("<Tab>o", " :tabonly<cr>",    { desc = "Only keep this tab"},    "n")
-map("<Tab>j", " gT",              { desc = "Go to previous tab"},    "n")
-map("<Tab>k", " gt",              { desc = "Go to next tab"},        "n")
-map("<Tab>J", " :tabfirst<cr>",   { desc = "Go to first tab"},       "n")
-map("<Tab>K", " :tablast<cr>",    { desc = "Go to last tab"},        "n")
+map("<Tab>n",  ":tabnew ",        { desc = "New tab"},               "n")
+map("<Tab>o",  ":tabonly<cr>",    { desc = "Only keep this tab"},    "n")
+map("<Tab>j",  "gT",              { desc = "Go to previous tab"},    "n")
+map("<Tab>k",  "gt",              { desc = "Go to next tab"},        "n")
+map("<Tab>J",  ":tabfirst<cr>",   { desc = "Go to first tab"},       "n")
+map("<Tab>K",  ":tablast<cr>",    { desc = "Go to last tab"},        "n")
 map("<Tab>mj", ":tabmove -1<cr>", { desc = "Move tab to the left"},  "n")
 map("<Tab>mk", ":tabmove +1<cr>", { desc = "Move tab to the right"}, "n")
-map("<Tab>c", " :tabclose<cr>",   { desc = "Close tab"}, "n")
+map("<Tab>c",  ":tabclose<cr>",   { desc = "Close tab"}, "n")
 
 -- Window manipulation
 map("<leader>s", ":split ",  { desc = "Horizontal split"},       "n")
